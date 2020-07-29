@@ -3,7 +3,7 @@
 laidLines | normalLines [
     {
         x Number // canvas x coord
-        y Number // canvas x coord
+        y Number // canvas y coord
     }
 ]
 lines {
