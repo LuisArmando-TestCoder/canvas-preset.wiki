@@ -1,4 +1,4 @@
-## How to use clear
+# How to use clear
 
 ## Use the clear function
 
