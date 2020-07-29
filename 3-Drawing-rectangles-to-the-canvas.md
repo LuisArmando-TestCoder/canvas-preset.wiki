@@ -14,19 +14,22 @@ rect {
 
 ## Use the render function
 ```JavaScript
-preset(({render}) => {
-    render(mySquareObject).rect()
-}, '#canvasForSquare')
+render(mySquareObject).rect()
 ```
 
-## Usage example
+## Example
 ```JavaScript
-render({
+const mySquareObject = {
     x: 73,
     y: 42,
     w: 144,
     h: 128,
     c: '#44f', // also '#44ff' | '#4444ff' | '#4444ffff' | 'rgb(68,68,255)' | 'rgba(68,68,255,1)'
     rot: 45
-}).rect()
+}
+
+preset(({size, render}) => {
+    size()
+    render(mySquareObject).rect()
+}, '#canvasForSquare')
 ```
