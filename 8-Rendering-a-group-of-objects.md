@@ -38,7 +38,7 @@ const mySquareObjectGroup = [{
     acceleration: 1
 }]
 
-const updateSquare = (object, index) => {
+const moveSquare = (object, index) => {
     object.x += object.acceleration * index
     object.rot++
 }
@@ -54,7 +54,7 @@ preset(({size, render, c}) => {
     renderGroup(
         'rect',
         mySquareObjectGroup,
-        updateSquare.bind({c}),
+        moveSquare.bind({c}),
         bounceSquare.bind({c})
     )
 }, '#canvasForSquareGroup')
