@@ -1,5 +1,3 @@
-# Using the Canvas-Preset rect interface
-
 ## First you need an object like
 ```
 rect {
