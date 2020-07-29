@@ -9,11 +9,11 @@ You could see it as an abstraction but it doesn't abstract the whole API as it p
 You **avoid boilerplating** when using the HTML5 Canvas API, your **code looks cleaner**, is **easier to write*, **easier to read**, you **don't relay on a frameworks** to use it
 
 ## Installing Canvas Preset
-```
+```bash
 npm i -S canvas-preset
 ```
 
 ## Importing Canvas Preset
-```
+```javascript
 import preset from 'canvas-preset'
 ```
