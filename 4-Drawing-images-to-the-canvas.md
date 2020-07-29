@@ -34,7 +34,7 @@ const myImageObject = {
 
 preset(({size, render}) => {
     size()
-    render(myImageObject).image()
+    render(myImageObject).img()
 }, '#canvasForImage')
 ```
 If the image is not specified this will behave like a regular rect object
