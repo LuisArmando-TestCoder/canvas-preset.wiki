@@ -5,7 +5,7 @@ img {
     y Number                 // canvas y coord
     w Number                 // rectangle width
     h Number                 // rectangle height
-    c CanvasColorString      // rectangle color
+    c CanvasColorString      // foreground color
     rot RotationDegreeNumber // rectangle rotation
     img HTMLImageElement     // image
 }
