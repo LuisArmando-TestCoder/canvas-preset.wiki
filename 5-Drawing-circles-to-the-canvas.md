@@ -4,7 +4,7 @@ arc {
     x Number                 // canvas x coord
     y Number                 // canvas y coord
     r Number                 // arc radius
-    c CanvasColorString      // rectangle color
+    c CanvasColorString      // color
 }
 ```
 
