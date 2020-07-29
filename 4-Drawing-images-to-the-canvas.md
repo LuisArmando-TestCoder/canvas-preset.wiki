@@ -1,6 +1,6 @@
 ## First you need an object like
 ```
-rect {
+img {
     x Number                 // canvas x coord
     y Number                 // canvas y coord
     w Number                 // rectangle width
