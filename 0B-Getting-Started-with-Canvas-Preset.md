@@ -9,7 +9,7 @@ As the canvas element id says, it is optional, if you don't use it the preset fu
 ```JavaScript
 preset(presetObject => {
     // this is it?
-}, 'theOptionalId')
+}, '#theOptionalId')
 ```
 
 ## Functions that presetObject provides
