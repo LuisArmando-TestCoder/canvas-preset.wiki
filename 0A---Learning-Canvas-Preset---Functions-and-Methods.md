@@ -9,7 +9,8 @@ You could see it as an abstraction but it doesn't abstract the whole API as it p
 You **avoid boilerplating** when using the HTML5 Canvas API, your **code looks cleaner**, is **easier to write**, **easier to read**, you **don't relay on frameworks** to use it
 
 ## What is cool about it?
-You provide it with an object with certain properties and it will handle the rendering, or set the boilerplate for rotating a line and more, so you can focus on the logic
+You provide it with an object with certain properties and it will handle the rendering
+Also, It can set the boilerplate for rotating a line and more... so you can focus on the logic
 
 ## Installing Canvas Preset
 ```bash
