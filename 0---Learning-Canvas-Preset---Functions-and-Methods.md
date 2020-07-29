@@ -14,6 +14,6 @@ npm i -S canvas-preset
 ```
 
 ## Importing Canvas Preset
-```javascript
+```JavaScript
 import preset from 'canvas-preset'
 ```
