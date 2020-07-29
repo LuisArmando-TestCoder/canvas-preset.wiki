@@ -40,7 +40,7 @@ const mySquareObjectGroup = [{
 }]
 
 const moveSquare = (object, index) => {
-    object.x += object.acceleration * index
+    object.x += object.acceleration * (index + 1)
     object.rot++
 }
 
