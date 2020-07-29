@@ -6,7 +6,7 @@ rect {
     w Number                 // rectangle width
     h Number                 // rectangle height
     c CanvasColorString      // rectangle color
-    rot RotationDegreeNumber // rectangle rotation
+    rot RotationDegreeNumber // foreground rotation
 }
 ```
 
