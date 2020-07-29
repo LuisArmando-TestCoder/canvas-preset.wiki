@@ -50,7 +50,7 @@ const bounceSquare = (object, index) => {
     if (isOutOfCanvas) object.acceleration = -object.acceleration
 }
 
-preset(({size, render, c, draw, clear}) => {
+preset(({size, renderGroup, c, draw, clear}) => {
     size()
     draw(() => {
         clear()
