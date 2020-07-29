@@ -49,13 +49,16 @@ const bounceSquare = (object, index) => {
     if (isOutOfCanvas) object.acceleration = -object.acceleration
 }
 
-preset(({size, render, c}) => {
+preset(({size, render, c, draw, clear}) => {
     size()
-    renderGroup(
-        'rect',
-        mySquareObjectGroup,
-        moveSquare.bind({c}),
-        bounceSquare.bind({c})
-    )
+    draw(() => {
+        clear()
+        renderGroup(
+            'rect',
+            mySquareObjectGroup,
+            moveSquare.bind({c}),
+            bounceSquare.bind({c})
+        )
+    })
 }, '#canvasForSquareGroup')
 ```
