@@ -12,7 +12,8 @@ rect {
 }
 ```
 
-```Use the render function
+## Use the render function
+```JavaScript
 preset(({render}) => {
     render(mySquareObject).rect()
 }, '#canvasForSquare')
