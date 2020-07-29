@@ -7,9 +7,10 @@ img {
     h Number                 // rectangle height
     c CanvasColorString      // rectangle color
     rot RotationDegreeNumber // rectangle rotation
-    img [HTMLImageElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement)    // image
+    img HTMLImageElement     // image
 }
 ```
+More about [HTMLImageElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement)
 
 ## Use the render function
 ```JavaScript
