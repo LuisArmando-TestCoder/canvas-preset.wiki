@@ -15,6 +15,8 @@ preset(presetObject => {
 ## Functions that presetObject provides
 ```JavaScript
 presetObject {
+    c,
+    ctx,
     size,
     clear,
     draw,
