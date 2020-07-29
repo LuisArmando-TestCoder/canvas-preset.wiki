@@ -26,28 +26,36 @@ const mySquareObjectGroup = [{
     w: 50,
     h: 50,
     c: '#44f',
-    rot: 5
+    rot: 5,
+    acceleration: 2
 }, {
     x: 100,
     y: 20,
     w: 150,
     h: 20,
     c: '#f44',
-    rot: 275
+    rot: 275,
+    acceleration: 1
 }]
 
 const updateSquare = (object, index) => {
-    object.x += 2 * (index + 1)
+    object.x += object.acceleration * index
     object.rot++
 }
 
-preset(({size, render}) => {
+const bounceSquare = (object, index) => {
+    const isOutOfCanvas = object.x + object.w / 2 > this.width ||
+                          object.x - object.w / 2 < 0
+    if (isOutOfCanvas) object.acceleration = -object.acceleration
+}
+
+preset(({size, render, c}) => {
     size()
     renderGroup(
         'rect',
         mySquareObjectGroup,
-        updateSquare,
-        bounceSquare
+        updateSquare.bind({c}),
+        bounceSquare.bind({c})
     )
 }, '#canvasForSquareGroup')
 ```
