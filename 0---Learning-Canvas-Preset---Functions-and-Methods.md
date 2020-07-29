@@ -15,6 +15,11 @@ You provide it with an object with certain properties and it will handle the ren
 ```bash
 npm i -S canvas-preset
 ```
+For latest version
+```bash
+npm i -S canvas-preset@latest
+```
+
 
 ## Importing Canvas Preset
 ```JavaScript
