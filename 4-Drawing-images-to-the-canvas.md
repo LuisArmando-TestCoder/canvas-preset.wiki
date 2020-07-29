@@ -37,3 +37,4 @@ preset(({size, render}) => {
     render(myImageObject).image()
 }, '#canvasForImage')
 ```
+If the image is not specified this will behave like a regular rect object
