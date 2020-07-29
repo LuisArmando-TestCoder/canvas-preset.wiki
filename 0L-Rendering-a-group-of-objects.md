@@ -6,6 +6,7 @@ Array [
     homogeneousShape // it can be any of these shape types rect | img | txt | arc | lines
 ]
 ```
+All the shapes in the array have to match the same type within its properties
 
 ## Use the renderGroup function
 ```JavaScript
