@@ -1,6 +1,6 @@
 # Using get2DVerticesDistance
 
-## First you need two objects like
+## Need two objects like
 
 ```
 vector {
