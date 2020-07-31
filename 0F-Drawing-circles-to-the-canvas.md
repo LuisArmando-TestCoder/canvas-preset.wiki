@@ -1,4 +1,4 @@
-## First you need an object like
+## Need an object like
 ```
 arc {
     x Number                 // canvas x coord
