@@ -6,7 +6,7 @@ Is a preset for the HTML5 Canvas API to avoid boilerplating
 You could see it as an abstraction but it doesn't abstract the whole API as it provides the canvas instance and the CanvasRenderingContext2D for the developer to use it whenever needed
 
 ## Why use Canvas Preset?
-You **avoid boilerplating** when using the HTML5 Canvas API, your **code looks cleaner**, is **easier to write**, **easier to read**, you **don't relay on frameworks** to use it
+You **avoid boilerplating** when using the [HTML5 Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API), your **code looks cleaner**, is **easier to write**, **easier to read**, you **don't relay on frameworks** to use it
 
 ## What is cool about it?
 You provide it with an object and it will handle the rendering.
