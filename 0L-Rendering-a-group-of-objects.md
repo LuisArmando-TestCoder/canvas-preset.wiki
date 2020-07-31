@@ -1,4 +1,4 @@
-## How to use renderGroup
+# How to use renderGroup
 
 ## First you need an array like
 ```
