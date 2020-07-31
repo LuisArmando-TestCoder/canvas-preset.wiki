@@ -1,4 +1,4 @@
-## First you need an object like
+## Need an object like
 ```
 txt {
     x Number                           // canvas x coord
