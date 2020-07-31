@@ -16,7 +16,10 @@ Is the event that will trigger the full screen
 
 ## About callback
 The **callback** property is **optional**. It will trigger every time the **triggerBy** event gets triggered on **element**. It will receive two parameters
-1. The first one tells if fullscreen is available `document.isFullScreen || document.webkitIsFullScreen || document.mozIsFullScreen`
+1. The first one tells if fullscreen is available 
+```JavaScript
+document.isFullScreen || document.webkitIsFullScreen || document.mozIsFullScreen
+```
 2. The second one is the **element** event
 
 ## About wrapper
