@@ -19,6 +19,6 @@ anyConfig {
     maxFrameRate Number // your desired maximum frame rate
 }
 ```
-This also depends on the browser maximum frame rate
+This also depends on the browser's implementation of requestAnimationFrame for the maximum frame rate
 
 [Information about frame rates](https://developer.mozilla.org/en-US/docs/Tools/Performance/Frame_rate#:~:text=In%20general%2C%20a%20high%20and,in%20response%20to%20some%20event.)
