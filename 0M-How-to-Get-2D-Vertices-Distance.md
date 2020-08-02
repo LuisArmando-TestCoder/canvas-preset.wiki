@@ -2,7 +2,7 @@
 
 ## Need two objects like
 
-```
+```JavaScript
 vector {
     x Number
     y Number
