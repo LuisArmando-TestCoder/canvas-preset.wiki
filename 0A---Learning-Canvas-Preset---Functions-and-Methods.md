@@ -1,7 +1,7 @@
 # Canvas Preset wiki
 
 ## What is Canvas Preset?
-Is a preset for the HTML5 Canvas API to avoid boilerplating
+A library to avoid boilerplating with the Canvas API and more
 
 You could see it as an abstraction but it doesn't abstract the whole API as it provides the canvas instance and the [CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D) for the developer to use it whenever needed
 
