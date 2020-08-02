@@ -1,5 +1,3 @@
-# Canvas Preset wiki
-
 ## What is Canvas Preset?
 A library to avoid boilerplating with the Canvas API and more
 
