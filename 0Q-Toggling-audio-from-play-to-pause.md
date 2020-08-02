@@ -14,4 +14,4 @@ The **triggerBy** property will be by default the string event name **'click'**
 If you set the **src** property this will overwrite src in the audio that you specified
 If you don't set an audio source this will be created inside the **setAudioToggle** function
 
-More about [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement), [DOM Events](https://developer.mozilla.org/en-US/docs/Web/Events), [HTMLAudioElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement), [absolute and relative paths)](https://en.wikipedia.org/wiki/Path_(computing)#Absolute_and_relative_paths) and [window](https://developer.mozilla.org/en-US/docs/Web/API/Window)
+More about [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement), [DOM Events](https://developer.mozilla.org/en-US/docs/Web/Events), [HTMLAudioElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement), [absolute and relative paths](https://en.wikipedia.org/wiki/Path_(computing)#Absolute_and_relative_paths) and [window](https://developer.mozilla.org/en-US/docs/Web/API/Window)
