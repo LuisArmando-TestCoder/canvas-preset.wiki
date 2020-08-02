@@ -7,7 +7,7 @@ preset(({draw}) => {
     }, optionalFrameRate)
 })
 ```
-This uses an underlying [requestAnimationFrame](https://developer.mozilla.org/es/docs/Web/API/Window/requestAnimationFrame)
+This uses [requestAnimationFrame](https://developer.mozilla.org/es/docs/Web/API/Window/requestAnimationFrame) under the hood
 
 ## About optionalFrameRate
 You could set it between 0 and a **maximumFrameRate** fps which by the default is 60
