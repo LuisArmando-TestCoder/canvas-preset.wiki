@@ -4,8 +4,8 @@
 preset(({draw}) => {
     draw(() => {
         // rendering functions and more can go here
-    })
-}, optionalFrameRate)
+    }, optionalFrameRate)
+})
 ```
 This uses an underlying requestAnimationFrame
 
