@@ -1,10 +1,24 @@
 ## Using the draw function
 
-```
+```JavaScript
 preset(({draw}) => {
     draw(() => {
-        // rendering goes here
+        // rendering functions and more can go here
     })
-})
+}, optionalFrameRate)
 ```
 This uses an underlying requestAnimationFrame
+
+## About optionalFrameRate
+You could set it between 0 and a **maximumFrameRate** fps which by the default is 60
+
+## About maximumFrameRate
+I you want to change the default maximumFrameRate just bind and object like
+```
+anyConfig {
+    maxFrameRate Number // your desired maximum frame rate
+}
+```
+This also depends on the browser maximum frame rate
+
+[Information about frame rates](https://developer.mozilla.org/en-US/docs/Tools/Performance/Frame_rate#:~:text=In%20general%2C%20a%20high%20and,in%20response%20to%20some%20event.)
