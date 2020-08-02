@@ -1,7 +1,7 @@
 # How to use renderGroup
 
 ## First you need an array like
-```
+```JavaScript
 Array [
     homogeneousShape // it can be any of these shape types: rect | img | txt | arc | lines
 ]
