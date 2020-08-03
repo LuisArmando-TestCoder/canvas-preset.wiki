@@ -15,15 +15,18 @@ render(myGradientObject).gradient()
 
 ## Example
 ```JavaScript
-const myGradientObject= {
-    x: 100,
-    y: 200,
-    r: 350,
-    colors: ['#cc2b5e', '#753a88']
-}
 
-preset(({size, render}) => {
-    size()
+preset(({size, draw, clear, c, render}) => {
+  size()
+  const myGradientObject = {
+        x: c.width / 2,
+        y: c.height / 2,
+        r: c.width / 2,
+        colors: ['#cc2b5e', '#753a88']
+    }
+  draw(() => {
+    clear()
     render(myGradientObject).gradient()
-}, '#canvasForGradient')
+  })
+})
 ```
