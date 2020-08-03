@@ -9,7 +9,7 @@ laidLines | normalLines [
 lines {
     x Number                      // canvas x coord (optional for laidLines)
     y Number                      // canvas y coord (optional for laidLines)
-    c CanvasColorString           // foreground color
+    c CanvasColorString           // border color
     w LineThicknessNumber > 0     // line thickness
     rot RotationDegreeNumber      // laid figure rotation (optional for laidLines)
     group laidLines | normalLines // array of {x, y} vectors
