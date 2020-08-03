@@ -17,16 +17,16 @@ render(myGradientObject).gradient()
 ```JavaScript
 
 preset(({size, draw, clear, c, render}) => {
-  size()
-  const myGradientObject = {
+    size()
+    const myGradientObject = {
         x: c.width / 2,
         y: c.height / 2,
         r: c.width / 2,
         colors: ['#cc2b5e', '#753a88']
     }
-  draw(() => {
-    clear()
-    render(myGradientObject).gradient()
-  })
+    draw(() => {
+        clear()
+        render(myGradientObject).gradient()
+    })
 })
 ```
