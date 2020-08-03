@@ -1,5 +1,5 @@
 ## Need an object like
-```
+```JavaScript
 gradient {
     x Number                   // canvas x coord
     y Number                   // canvas y coord
