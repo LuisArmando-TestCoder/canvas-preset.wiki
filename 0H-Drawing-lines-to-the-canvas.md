@@ -13,6 +13,7 @@ lines {
     w LineThicknessNumber > 0     // line thickness
     rot RotationDegreeNumber      // laid figure rotation (optional for laidLines)
     group laidLines | normalLines // array of {x, y} vectors
+    scale Number                  // scaling of the group
 }
 ```
 
