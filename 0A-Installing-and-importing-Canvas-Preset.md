@@ -2,7 +2,7 @@
 ```bash
 npm i -S canvas-preset
 ```
-For latest version
+Or for the latest version
 ```bash
 npm i -S canvas-preset@latest
 ```
@@ -12,3 +12,9 @@ npm i -S canvas-preset@latest
 ```JavaScript
 import preset from 'canvas-preset'
 ```
+
+## Importing very last version from CDN
+```JavaScript
+import preset from 'https://luisarmando-testcoder.github.io/canvas-preset/index.js'
+```
+This could be useful when using the Codepen editor or some other sort of online editors
