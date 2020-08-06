@@ -17,4 +17,4 @@ import preset from 'canvas-preset'
 ```JavaScript
 import preset from 'https://luisarmando-testcoder.github.io/canvas-preset/index.js'
 ```
-This could be useful when using some sort of online editors
+Useful when using some sort of online editors
