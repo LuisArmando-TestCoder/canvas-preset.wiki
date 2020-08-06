@@ -1,5 +1,5 @@
 ## What is Canvas Preset?
-A library focused on avoiding boilerplating when using Web APIs (specially the Canvas API) by abstracting its most common use cases
+A library focused on avoiding boilerplating when using Web APIs **(specially the Canvas API)** by abstracting its most common use cases
 
 Currently abstracting these Web APIs
 * [HTML5 Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
