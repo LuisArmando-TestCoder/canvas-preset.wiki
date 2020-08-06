@@ -13,7 +13,7 @@ npm i -S canvas-preset@latest
 import preset from 'canvas-preset'
 ```
 
-## Importing very last version from CDN
+## Importing very last master version from CDN
 ```JavaScript
 import preset from 'https://luisarmando-testcoder.github.io/canvas-preset/index.js'
 ```
