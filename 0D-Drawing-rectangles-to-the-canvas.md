@@ -22,7 +22,7 @@ const mySquareObject = {
     y: 42,
     w: 144,
     h: 128,
-    c: '#44f'
+    c: '#44f',
     rot: 45
 }
 
