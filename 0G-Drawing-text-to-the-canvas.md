@@ -20,7 +20,7 @@ render(myTextObject).txt()
 const myTextObject= {
     x: 73,
     y: 42,
-    c: '#44f', // also '#44ff' | '#4444ff' | '#4444ffff' | 'rgb(68,68,255)' | 'rgba(68,68,255,1)'
+    c: '#44f',
     txt: 'Hello, Canvas Preset'
 }
 
