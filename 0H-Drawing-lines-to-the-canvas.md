@@ -39,7 +39,7 @@ const myLinesObject= {
     x: 73,
     y: 42,
     w: 2,
-    c: '#44f', // also '#44ff' | '#4444ff' | '#4444ffff' | 'rgb(68,68,255)' | 'rgba(68,68,255,1)'
+    c: '#44f',
     rot: 45,
     group: [
         {x: 0, y: 0},
