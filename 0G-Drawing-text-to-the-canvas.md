@@ -12,7 +12,7 @@ More about [CanvasRenderingContext2D.font](https://developer.mozilla.org/en-US/d
 
 ## Use the render function
 ```JavaScript
-render(myTextObject).txt()
+render(myTextObject).text()
 ```
 
 ## Example
@@ -20,12 +20,13 @@ render(myTextObject).txt()
 const myTextObject= {
     x: 73,
     y: 42,
-    c: '#44f',
-    txt: 'Hello, Canvas Preset'
+    font: '10px monospace',
+    color: '#44f',
+    text: 'Hello, Canvas Preset'
 }
 
 preset(({size, render}) => {
     size()
-    render(myTextObject).txt()
+    render(myTextObject).text()
 }, '#canvasForText')
 ```
