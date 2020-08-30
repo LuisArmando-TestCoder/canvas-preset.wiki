@@ -1,10 +1,10 @@
 ## Need an object like
 ```
 arc {
-    x Number                 // canvas x coord
-    y Number                 // canvas y coord
-    r Number                 // arc radius
-    c CanvasColorString      // foreground color
+    x Number
+    y Number
+    radius Number
+    color CanvasColorString
 }
 ```
 
@@ -18,8 +18,8 @@ render(myArcObject).arc()
 const myArcObject= {
     x: 73,
     y: 42,
-    r: 20,
-    c: '#44f',
+    radius: 20,
+    color: '#44f',
 }
 
 preset(({size, render}) => {
