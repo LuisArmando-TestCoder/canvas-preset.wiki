@@ -9,9 +9,9 @@ laidLines | normalLines [
 lines {
     x Number                      // canvas x coord (optional for laidLines)
     y Number                      // canvas y coord (optional for laidLines)
-    c CanvasColorString           // border color
-    w LineThicknessNumber > 0     // line thickness
-    rot RotationDegreeNumber      // laid figure rotation (optional for laidLines)
+    color CanvasColorString           // border color
+    thickness LineThicknessNumber > 0     // line thickness
+    rotation RotationDegreeNumber      // laid figure rotation (optional for laidLines)
     group laidLines | normalLines // array of {x, y} vectors
     scale Number                  // scaling of the group
 }
@@ -38,9 +38,9 @@ render(myLinesObject).lines()
 const myLinesObject= {
     x: 73,
     y: 42,
-    w: 2,
-    c: '#44f',
-    rot: 45,
+    thickness: 2,
+    color: '#44f',
+    rotation: 45,
     group: [
         {x: 0, y: 0},
         {x: 0, y: 100}
