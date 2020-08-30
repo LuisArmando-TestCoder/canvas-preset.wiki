@@ -1,12 +1,12 @@
 ### Need an object like
 ```
 rect {
-    x Number                 // canvas x coord
-    y Number                 // canvas y coord
-    w Number                 // rectangle width
-    h Number                 // rectangle height
-    c CanvasColorString      // foreground color
-    rot RotationDegreeNumber // rectangle rotation
+    x Number
+    y Number
+    width Number
+    height Number
+    color CanvasColorString
+    rotation RotationDegreeNumber
 }
 ```
 
@@ -20,10 +20,10 @@ render(mySquareObject).rect()
 const mySquareObject = {
     x: 73,
     y: 42,
-    w: 144,
-    h: 128,
-    c: '#44f',
-    rot: 45
+    width: 144,
+    height: 128,
+    color: '#44f',
+    rotation: 45
 }
 
 preset(({size, render}) => {
