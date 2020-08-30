@@ -1,10 +1,10 @@
 ## Need an object like
 ```JavaScript
 gradient {
-    x Number                   // canvas x coord
-    y Number                   // canvas y coord
-    r Number > 0               // circular gradient radius
-    colors []CanvasColorString // colors array
+    x Number
+    y Number
+    radius Number > 0
+    colors []CanvasColorString
 }
 ```
 
@@ -21,7 +21,7 @@ preset(({size, draw, clear, c, render}) => {
     const myGradientObject = {
         x: c.width / 2,
         y: c.height / 2,
-        r: c.width / 2,
+        radius: c.width / 2,
         colors: ['#cc2b5e', '#753a88']
     }
     draw(() => {
