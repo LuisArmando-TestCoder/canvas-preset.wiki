@@ -18,7 +18,7 @@ lines {
 ```
 
 ## What means to have laid lines
-Think about a group of vectors that when you trace a line trough them you end up with the shape a plane, bird, car, hat, etc. If you had that group of vectors coords initially laid to left top side of the canvas you would have a of group laid lines
+Think about a group of vectors that when you trace a line trough them you end up with the shape a plane, bird, car, hat, etc. If you had that group of vectors coords initially laid to left top side of the canvas you would have a group of laid lines
 
 In other words, the lowest x coord of the group equals 0 and the lowest y coord equals 0 as well, while the shape still intact
 
