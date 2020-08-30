@@ -1,4 +1,4 @@
-#### Passing through major updates
+# canvas-preset v3.x.x
 
 ## What is Canvas Preset?
 A library focused on avoiding boilerplates when using Web APIs **(specially the Canvas API)** by abstracting its most common use cases
