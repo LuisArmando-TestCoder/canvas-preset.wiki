@@ -1,20 +1,20 @@
 ## Need an object like
 ```
 img {
-    x Number                 // canvas x coord
-    y Number                 // canvas y coord
-    w Number                 // rectangle width
-    h Number                 // rectangle height
-    c CanvasColorString      // foreground color
-    rot RotationDegreeNumber // rectangle rotation
-    img HTMLImageElement     // image
+    x Number
+    y Number
+    width Number
+    height Number
+    color CanvasColorString
+    rotation RotationDegreeNumber
+    image HTMLImageElement
 }
 ```
 More about [HTMLImageElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement)
 
 ## Use the render function
 ```JavaScript
-render(myImageObject).img()
+render(myImageObject).image()
 ```
 
 ## Example
@@ -25,11 +25,11 @@ myImage.src = 'picture.jpg'
 const myImageObject = {
     x: 73,
     y: 42,
-    w: 144,
-    h: 128,
-    c: '#44f',
-    rot: 45,
-    img: myImage 
+    width: 144,
+    height: 128,
+    color: '#44f',
+    rotation: 45,
+    image: myImage 
 }
 
 preset(({size, render}) => {
