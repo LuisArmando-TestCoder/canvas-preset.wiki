@@ -3,7 +3,7 @@
 arc {
     x Number
     y Number
-    radius Number
+    radious Number
     color CanvasColorString
 }
 ```
@@ -18,7 +18,7 @@ render(myArcObject).arc()
 const myArcObject= {
     x: 73,
     y: 42,
-    radius: 20,
+    radious: 20,
     color: '#44f',
 }
 
