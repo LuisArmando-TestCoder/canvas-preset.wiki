@@ -3,7 +3,7 @@
 gradient {
     x Number
     y Number
-    radius Number > 0
+    radious Number > 0
     colors []CanvasColorString
 }
 ```
@@ -21,7 +21,7 @@ preset(({size, draw, clear, c, render}) => {
     const myGradientObject = {
         x: c.width / 2,
         y: c.height / 2,
-        radius: c.width / 2,
+        radious: c.width / 2,
         colors: ['#cc2b5e', '#753a88']
     }
     draw(() => {
