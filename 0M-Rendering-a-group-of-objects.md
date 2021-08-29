@@ -21,32 +21,34 @@ renderGroup(
 
 ## Example
 ```JavaScript
+import preset from 'https://luisarmando-testcoder.github.io/canvas-preset/index.js'
+
 const mySquareObjectGroup = [{
-    x: 0,
-    y: 2,
-    w: 50,
-    h: 50,
-    c: '#44f',
-    rot: 5,
+    x: 100,
+    y: 20,
+    width: 50,
+    height: 50,
+    color: '#44f',
+    rotation: 5,
     acceleration: 2
 }, {
     x: 100,
     y: 20,
-    w: 150,
-    h: 20,
-    c: '#f44',
-    rot: 275,
+    width: 150,
+    height: 20,
+    color: '#f44',
+    rotation: 275,
     acceleration: 1
 }]
 
 const moveSquare = (object, index) => {
     object.x += object.acceleration * (index + 1)
-    object.rot++
+    object.rotation++
 }
 
-const bounceSquare = (object, index) => {
-    const isOutOfCanvas = object.x + object.w / 2 > this.width ||
-                          object.x - object.w / 2 < 0
+function bounceSquare(object, index) {
+    const isOutOfCanvas = object.x + object.width / 2 > this.width ||
+                          object.x - object.width / 2 < 0
     if (isOutOfCanvas) object.acceleration = -object.acceleration
 }
 
@@ -57,9 +59,9 @@ preset(({size, renderGroup, c, draw, clear}) => {
         renderGroup(
             'rect',
             mySquareObjectGroup,
-            moveSquare.bind({c}),
-            bounceSquare.bind({c})
+            moveSquare.bind(c),
+            bounceSquare.bind(c)
         )
     })
-}, '#canvasForSquareGroup')
+})
 ```
