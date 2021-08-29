@@ -18,7 +18,7 @@ render(myArcObject).arc()
 const myArcObject= {
     x: 73,
     y: 42,
-    radious: 20,
+    radius: 20,
     color: '#44f',
 }
 
